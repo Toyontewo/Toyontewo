@@ -11,9 +11,6 @@ AI automation builder and product-minded developer
 [Website](https://toyontewo.xyz) · [LinkedIn](https://www.linkedin.com/in/toyontewo/) · [Email](mailto:toyontewo@gmail.com)
 
 </div>
-
-<br />
-
 ### What I build
 
 - AI-assisted workflows that cut repetitive operational work
