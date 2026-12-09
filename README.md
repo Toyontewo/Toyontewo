@@ -14,8 +14,6 @@ AI automation builder and product-minded developer
 
 <br />
 
-I build practical systems that move businesses from scattered, manual work to clear workflows, useful AI and software people can trust on day one.
-
 ### What I build
 
 - AI-assisted workflows that cut repetitive operational work
